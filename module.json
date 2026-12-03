@@ -1,0 +1,123 @@
+{
+	"id": "plutonium-cn",
+	"type": "module",
+	"title": "Plutonium CN",
+	"description": "一个专为Foundry VTT使用的<a href=\"https://5e.kiwee.top\" target=\"_blank\" rel=\"noopener noreferrer\">5etools</a>整合包.",
+	"version": "2.20.6.cn.1",
+	"authors": [
+		{
+			"name": "Giddy",
+			"url": "https://www.patreon.com/Giddy5e",
+			"discord": "giddy_",
+			"flags": {
+				"patreon": "Giddy5e",
+				"github": "TheGiddyLimit"
+			}
+		},
+		{
+			"name": "Kiwee",
+			"flags": {
+				"github": "tjliqy"
+			}
+		}
+	],
+	"readme": "README.md",
+	"license": "UNLICENSED",
+	"bugs": "https://qm.qq.com/cgi-bin/qm/qr?k=fOUC80pmitToiwsDtFJQMCmY7jLuDL5V&jump_from=webapi&authKey=bE8q9dX++qmGNJXhbdaw1Q9i0wBECr8zlM7GKGxzG0WZvc37BWEoFEBz7iIz2BGw",
+	"changelog": "https://ai.feishu.cn/wiki/HOC5wOIkBiFgcUknicncz9f2nhc",
+	"url": "https://5e.kiwee.top/",
+	"manifest": "https://github.com/5eTools-Plutonium-CN/Plutonium-CN-Next/releases/latest/download/module-foundry13.json",
+	"download": "https://github.com/5eTools-Plutonium-CN/Plutonium-CN-Next/releases/v2.15.6/download/plutonium-cn.zip",
+	"compatibility": {
+		"minimum": "14",
+		"verified": "14.370",
+		"maximum": "14.999"
+	},
+	"socket": true,
+	"persistentStorage": true,
+	"esmodules": [
+		"./js/Bundle.js"
+	],
+	"styles": [
+		"./css/main.css"
+	],
+	"packs": [
+		{
+			"name": "macros",
+			"label": "Macros",
+			"path": "packs/macros",
+			"module": "plutonium",
+			"system": "dnd5e",
+			"type": "Macro"
+		}
+	],
+	"languages": [
+		{
+			"lang": "en",
+			"name": "English",
+			"path": "lang/en.json"
+		},
+		{
+			"lang": "cn",
+			"name": "简体中文",
+			"path": "lang/cn.json"
+		}
+	],
+	"relationships": {
+		"systems": [
+			{
+				"id": "dnd5e",
+				"type": "system",
+				"compatibility": {
+					"minimum": "5.3.0",
+					"verified": "6.1.1",
+					"maximum": "6.1.999"
+				}
+			},
+			{
+				"id": "dnd4e",
+				"type": "system"
+			},
+			{
+				"id": "lancer",
+				"type": "system"
+			}
+		],
+		"requires": [
+			{
+				"id": "lib-wrapper",
+				"type": "module",
+				"compatibility": {
+					"minimum": "1.13.0.0"
+				},
+				"reason": "libWrapper is used to patch Foundry methods and functions, extending or altering their functionality."
+			}
+		],
+		"conflicts": [
+			{
+				"id": "better-rolltables",
+				"type": "module",
+				"reason": "Better Rolltables is incompatible with the \"Render >3 Levels of Folder Nesting\" option, which will be disabled."
+			},
+			{
+				"id": "plutonium",
+				"type": "module",
+				"reason": "此模组包含原版Plutonium的所有功能，无需安装原版Plutonium，同时开启会出现大量冲突。"
+			}
+		]
+	},
+	"media": [
+		{
+			"type": "setup",
+			"url": "modules/plutonium-cn/media/img/thumbnail-setup.webp"
+		}
+	],
+	"documentTypes": {
+		"JournalEntryPage": {
+			"url": {}
+		}
+	},
+	"flags": {
+		"attributions": "https://raw.githubusercontent.com/5eTools-Plutonium-CN/Plutonium-CN-Next/master/ATTRIBUTIONS.md"
+	}
+}
