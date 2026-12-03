@@ -26,8 +26,8 @@
 	"bugs": "https://qm.qq.com/cgi-bin/qm/qr?k=fOUC80pmitToiwsDtFJQMCmY7jLuDL5V&jump_from=webapi&authKey=bE8q9dX++qmGNJXhbdaw1Q9i0wBECr8zlM7GKGxzG0WZvc37BWEoFEBz7iIz2BGw",
 	"changelog": "https://ai.feishu.cn/wiki/HOC5wOIkBiFgcUknicncz9f2nhc",
 	"url": "https://5e.kiwee.top/",
-	"manifest": "https://github.com/5eTools-Plutonium-CN/Plutonium-CN-Next/releases/latest/download/module-foundry13.json",
-	"download": "https://github.com/5eTools-Plutonium-CN/Plutonium-CN-Next/releases/v2.15.6/download/plutonium-cn.zip",
+	"manifest": "https://github.com/5eTools-Plutonium-CN/Plutonium-CN-Next/releases/latest/download/module.json",
+	"download": "https://github.com/5eTools-Plutonium-CN/Plutonium-CN-Next/releases/latest/download/plutonium-cn.zip",
 	"compatibility": {
 		"minimum": "14",
 		"verified": "14.370",
