@@ -3,7 +3,7 @@
 	"type": "module",
 	"title": "Plutonium CN",
 	"description": "一个专为Foundry VTT使用的<a href=\"https://5e.kiwee.top\" target=\"_blank\" rel=\"noopener noreferrer\">5etools</a>整合包.",
-	"version": "2.20.6.cn.1",
+	"version": "2.20.7.cn.1",
 	"authors": [
 		{
 			"name": "Giddy",
